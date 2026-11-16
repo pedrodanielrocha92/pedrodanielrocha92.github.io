@@ -39,4 +39,14 @@
 #section-resume-skills > .grid {
   gap: calc(var(--spacing) * 15);
 }
+
+/* Markdown body images (render-image partial) should span the full text-column
+   width. The theme's render-image hardcodes a width="760" attribute, which
+   caps images at 760px in the wider containers (this site's .prose is 1100px).
+   The data-zoomable attribute only exists on body images from that partial,
+   so this does not affect cards, covers, or avatars. */
+figure img[data-zoomable] {
+  width: 100%;
+  height: auto;
+}
   
