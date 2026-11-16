@@ -49,6 +49,7 @@ sections:
         This work is conducted in close collaboration with industry, allowing research questions to emerge from real inspection challenges and providing a direct connection between methodological development and practical requirements. Ultimately, I aim to contribute to the development of intelligent vision systems that are not only accurate in controlled experiments, but reliable, scalable, and useful in real-world inspection.
 
         [![Graphical Abstract](uploads/graphical_abstract.png)](/publications/ieee-access/)
+
     design:
       css_class: "max-w-full mx-auto text-9xl"
     ce: "section-research"
@@ -109,7 +110,7 @@ sections:
       subtitle: ""
       text: ""
       page_type: "events"
-      count: 2
+      count: 4
       filters:
         author: ""
         category: ""
@@ -122,7 +123,7 @@ sections:
       order: "desc"
       sort_by: "Date"
     design:
-      view: "card" # card compact showcase citation list masonry article-grid date-title-summary slides-gallery
+      view: "slides-gallery" # card compact showcase citation list masonry article-grid date-title-summary slides-gallery
       columns: 2
     ce: "section-events"
     id: "events"
