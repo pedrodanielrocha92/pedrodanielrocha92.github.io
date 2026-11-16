@@ -19,7 +19,8 @@ peer_reviewed: true
 open_access: false
 license: IEEE Copyright
 awards:
-  - name: ""
+  - name: "Oral Presentation"
+  - name: "Best Student Paper Runner-up"
     level: ""
     note: ""
 funding:
@@ -42,22 +43,28 @@ hugoblox:
     # arxiv: ""
     doi: 10.1109/ISPA66905.2025.11259463
 links:
+  - icon: document
+    name: event
+    url: /events/ispa-2025/
+
   - type: pdf
     url: paper_ISPA_2025_Annotations_Impact_Pedro_Daniel_Rocha.pdf
-  #- type: code
-  #  url: ""
-  #- type: dataset
-  #  url: ""
   #- type: poster
   #  url: ""
   #- type: project
   #  url: ""
   - type: slides
     url: slides_ISPA_2025_Annotations_Impact_Pedro_Daniel_Rocha.pdf
-  #- type: source
-  #  url: ""
   - type: video
     url: "https://youtu.be/RCFdAKMG9ac"
+    
+  #- type: source
+  #  url: "https://github.com/pedrodanielrocha92/annotations-impact-ispa-2025"
+  - type: code
+    url: "https://www.kaggle.com/pedrodanielrocha" # https://github.com/pedrodanielrocha92
+  - type: dataset
+    url: "https://www.kaggle.com/pedrodanielrocha" # zendo
+
 image:
   caption: "Evaluating the impact of annotation detail level on HV insulator defect detection."
   focal_point: ""
@@ -87,12 +94,13 @@ Three quality dimensions, each evaluated in isolation:
 
 Three levels per dimension × 4 cross-validation folds × 3 model sizes (YOLOv11 s/m/l) = 36 models each, **108 trained models** in total. Primary metric: AP50. Inference 11.9–35.4 ms/image (small–large).
 
-<figure>
+![Experiment dimensions and domain configurations.](figures/method.png "Experiment design: one dimension varied per experiment while the others are held fixed, giving 108 trained models.")
+<!--<figure>
   <img src="figures/method.png" alt="Experiment dimensions and domain configurations." width="100%">
   <figcaption>
   Experiment design: one dimension varied per experiment while the others are held fixed, giving 108 trained models.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Data
 
@@ -109,19 +117,21 @@ Three levels per dimension × 4 cross-validation folds × 3 model sizes (YOLOv11
 - Only `careful` labelling achieved high recall; `string` is unaffected, since the QC threshold does not apply to functional assets.
 - `flash` reaches AP50 = 82.82% under careful QC (889 instances), while `broken` drops to 49.3% in the reference set (265 instances).
 
-<figure>
+![Annotation consistency: quality control levels and instance counts.](figures/noise.png "Quality-control levels — basic only flags obvious defects, careful also labels subtle ones — with instance counts per class.")
+<!--<figure>
   <img src="figures/noise.png" alt="Annotation consistency: quality control levels and instance counts." width="100%">
   <figcaption>
   Quality-control levels — basic only flags obvious defects, careful also labels subtle ones — with instance counts per class.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![AP50 per class across quality-control policies.](figures/noise_results.png "AP50 per class across QC policies (cross-validation folds averaged). Higher instance counts under careful labelling lift the defective classes.")
+<!--<figure>
   <img src="figures/noise_results.png" alt="AP50 per class across quality-control policies." width="100%">
   <figcaption>
   AP50 per class across QC policies (cross-validation folds averaged). Higher instance counts under careful labelling lift the defective classes.
   </figcaption>
-</figure>
+</figure>-->
 
 #### Spatial Granularity
 
@@ -130,19 +140,21 @@ Three levels per dimension × 4 cross-validation folds × 3 model sizes (YOLOv11
 - Similar recall across variants, but precision rises from `boxL` → `boxS` → `polygon`.
 - Raising the IoU threshold penalises box annotations more than polygons.
 
-<figure>
+![Spatial granularity: object shape levels and instance counts.](figures/spatial.png "Object-shape levels — large box, small box (inscribed in the polygon), and polygon — with instance counts per class.")
+<!--<figure>
   <img src="figures/spatial.png" alt="Spatial granularity: object shape levels and instance counts." width="100%">
   <figcaption>
   Object-shape levels — large box, small box (inscribed in the polygon), and polygon — with instance counts per class.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![Per-class precision across object shape levels.](figures/spatial_results.png "Per-class precision across object shapes (averaged over model sizes). Tighter boundaries reduce background false positives.")
+<!--<figure>
   <img src="figures/spatial_results.png" alt="Per-class precision across object shape levels." width="100%">
   <figcaption>
   Per-class precision across object shapes (averaged over model sizes). Tighter boundaries reduce background false positives.
   </figcaption>
-</figure>
+</figure>-->
 
 #### Categorical Definition
 
@@ -152,19 +164,21 @@ Three levels per dimension × 4 cross-validation folds × 3 model sizes (YOLOv11
 - Annotated functional assets do not necessarily improve detection of defective ones.
 - This assumption is challenged by our later [ICIP 2026](https://doi.org/10.1109/ICIP61757.2026.11630265) work, which shows non-defective asset labels do help on a different dataset.
 
-<figure>
+![Categorical definition: class subsets and instance counts.](figures/classes.png "Class subsets — 4, 3, and 2 classes — with instance counts. `good` dominates the annotations (3,341 instances).")
+<!--<figure>
   <img src="figures/classes.png" alt="Categorical definition: class subsets and instance counts." width="100%">
   <figcaption>
   Class subsets — 4, 3, and 2 classes — with instance counts. `good` dominates the annotations (3,341 instances).
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![mAP50 across class-count strategies.](figures/classes_results.png "mAP50 across class counts, averaged over classes. No systematic trend — adding functional classes does not improve defective-class detection.")
+<!--<figure>
   <img src="figures/classes_results.png" alt="mAP50 across class-count strategies." width="100%">
   <figcaption>
   mAP50 across class counts, averaged over classes. No systematic trend — adding functional classes does not improve defective-class detection.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Takeaways
 

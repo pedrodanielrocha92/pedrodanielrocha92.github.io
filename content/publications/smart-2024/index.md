@@ -80,12 +80,13 @@ First-step evaluation toward low-complexity models for smart-grid integration. T
 - Validation split carefully separated (15%) to avoid mirrored leakage between train and valid.
 - Edge-cropped discs and good discs adjacent to broken ones are often not annotated, which bounds metric reliability.
 
-<figure>
+![IDID example with missing annotations on edge-cropped and adjacent discs.](figures/miss_annotations.jpg "IDID annotation gaps: edge-cropped discs and adjacent good discs left unannotated.")
+<!--<figure>
   <img src="figures/miss_annotations.jpg" alt="IDID example with missing annotations on edge-cropped and adjacent discs." width="100%">
   <figcaption>
   IDID annotation gaps: edge-cropped discs and adjacent good discs left unannotated.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Experiment
 
@@ -101,26 +102,29 @@ First-step evaluation toward low-complexity models for smart-grid integration. T
 - YOLO converges with best validation at epoch 56 (early stop at 71); box loss improves only slightly from pre-trained weights, class attribution improves most.
 - Faster leads slightly on classification for good/broken, YOLO leads on box regression (mAP50-95 decay) and generalizes better to blurred EDP images.
 
-<figure>
+![YOLOv8s training and validation loss curves.](figures/training_loss_hvi.png "YOLOv8s training dynamics: box and classification loss, train vs valid. Valid stalls after epoch 56.")
+<!--<figure>
   <img src="figures/training_loss_hvi.png" alt="YOLOv8s training and validation loss curves." width="100%">
   <figcaption>
   YOLOv8s training dynamics: box and classification loss, train vs valid. Valid stalls after epoch 56.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![YOLOv8s precision, recall, F1 and precision-recall curves.](figures/results_hvi.png "YOLOv8s validation curves. Broken is conservative but precise (high precision, lower recall); good has highest recall.")
+<!--<figure>
   <img src="figures/results_hvi.png" alt="YOLOv8s precision, recall, F1 and precision-recall curves." width="100%">
   <figcaption>
   YOLOv8s validation curves. Broken is conservative but precise (high precision, lower recall); good has highest recall.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![YOLOv8s confusion matrices, absolute and normalized.](figures/cm_hvi.png "Confusion at 0.25 confidence. Many good predictions on background might reflect missing annotations rather than pure false positives.")
+<!--<figure>
   <img src="figures/cm_hvi.png" alt="YOLOv8s confusion matrices, absolute and normalized." width="100%">
   <figcaption>
   Confusion at 0.25 confidence. Many good predictions on background might reflect missing annotations rather than pure false positives.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Qualitative check
 
@@ -128,12 +132,13 @@ First-step evaluation toward low-complexity models for smart-grid integration. T
 - Typical YOLO confusions: bird droppings vs flashover, occlusions, defocus treated as background, unseen glass insulators.
 - Faster struggles more off-focus and in evening light; both show duplicate boxes with different labels on the same object.
 
-<figure>
+![Side-by-side YOLOv8s (top) and Faster R-CNN (bottom) predictions.](figures/yolo_vs_faster.jpg "Same scenes, top YOLOv8s vs bottom Faster R-CNN. On the left, YOLO detects a flashover and a broken disc that Faster misses. On the right, YOLO misses several broken discs that Faster detects.")
+<!--<figure>
   <img src="figures/yolo_vs_faster.jpg" alt="Side-by-side YOLOv8s (top) and Faster R-CNN (bottom) predictions." width="100%">
   <figcaption>
   Same scenes, top YOLOv8s vs bottom Faster R-CNN. On the left, YOLO detects a flashover and a broken disc that Faster misses. On the right, YOLO misses several broken discs that Faster detects.
   </figcaption>
-</figure>
+</figure>-->
 
 
 ### Takeaways

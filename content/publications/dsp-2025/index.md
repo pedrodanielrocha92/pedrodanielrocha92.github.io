@@ -87,13 +87,15 @@ Simple comparative study: pre-trained vs fine-tuned Florence-2 on HV insulator i
 - **IDID:** 400 unique images (1,600 with mirroring); classes: String Insulator, Good Disc, Broken Disc, Flashover Shell.
 - Splits: train 300 / 3,211 instances, valid 100 / 1,517, test 88 / 1,184.
 
-<figure>
+![Canonical dataset samples.](figures/data_sample.jpg "Canonical samples of each class, with annotation counts per class across splits.")
+![Annotation counts per class across train, validation and test splits.](figures/annotation_count.png)
+<!--<figure>
   <img src="figures/data_sample.jpg" alt="Canonical dataset samples." width="100%">
   <img src="figures/annotation_count.png" alt="Annotation counts per class across train, validation and test splits." width="100%">
   <figcaption>
   Canonical samples of each class, with annotation counts per class across splits.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Results
 
@@ -102,37 +104,41 @@ Simple comparative study: pre-trained vs fine-tuned Florence-2 on HV insulator i
 - PT captions stay generic and often hallucinate off-domain objects; FT collapses to the trained class names with repetitive text.
 - GPT-4o ground truth stays descriptive and domain-specific.
 
-<figure>
+![Detailed caption results, example 1.](figures/caption1.jpg "Detailed caption, example 1: PT vs FT against GPT-4o ground truth.")
+<!--<figure>
   <img src="figures/caption1.jpg" alt="Detailed caption results, example 1." width="100%">
   <figcaption>
   Detailed caption, example 1: PT vs FT against GPT-4o ground truth.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![Detailed caption results, example 2.](figures/caption2.jpg "Detailed caption, example 2: PT vs FT against GPT-4o ground truth.")
+<!--<figure>
   <img src="figures/caption2.jpg" alt="Detailed caption results, example 2." width="100%">
   <figcaption>
   Detailed caption, example 2: PT vs FT against GPT-4o ground truth.
   </figcaption>
-</figure>
+</figure>-->
 
 #### Segmentation
 
 - Works on blurred backgrounds even pre-trained, with visible errors; fine-tuning improves masks but with mixed per-object results.
 
-<figure>
+![Phrase grounding segmentation by the pre-trained model.](figures/phrase2segment_PT.jpg "Phrase grounding to segmentation with the pre-trained model on a free-text defect description.")
+<!--<figure>
   <img src="figures/phrase2segment_PT.jpg" alt="Phrase grounding segmentation by the pre-trained model." width="100%">
   <figcaption>
   Phrase grounding to segmentation with the pre-trained model on a free-text defect description.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![Region-to-segmentation: labels vs PT vs FT.](figures/box2segment.jpg "Region-to-segmentation: ground-truth labels vs pre-trained vs fine-tuned masks.")
+<!--<figure>
   <img src="figures/box2segment.jpg" alt="Region-to-segmentation: labels vs PT vs FT." width="100%">
   <figcaption>
   Region-to-segmentation: ground-truth labels vs pre-trained vs fine-tuned masks.
   </figcaption>
-</figure>
+</figure>-->
 
 #### Object Detection
 
@@ -149,19 +155,21 @@ Simple comparative study: pre-trained vs fine-tuned Florence-2 on HV insulator i
 
 Multimodal models remain well behind these specialist CNN detectors, despite comparable or larger parameter counts — a key limitation for inspection use.
 
-<figure>
+![Object detection: labels vs FT, example 1.](figures/OD1.jpg "Detection example 1: ground-truth labels vs FT output — broken disc and surrounding good discs recovered.")
+<!--<figure>
   <img src="figures/OD1.jpg" alt="Object detection: labels vs FT, example 1." width="100%">
   <figcaption>
   Detection example 1: ground-truth labels vs FT output — broken disc and surrounding good discs recovered.
   </figcaption>
-</figure>
+</figure>-->
 
-<figure>
+![Object detection: labels vs FT, example 2.](figures/OD2.jpg "Detection example 2: ground-truth labels vs FT output on a flashover string.")
+<!--<figure>
   <img src="figures/OD2.jpg" alt="Object detection: labels vs FT, example 2." width="100%">
   <figcaption>
   Detection example 2: ground-truth labels vs FT output on a flashover string.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Takeaways
 

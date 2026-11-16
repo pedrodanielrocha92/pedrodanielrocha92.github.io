@@ -43,6 +43,9 @@ hugoblox:
     # arxiv: ""
     doi: 10.1109/ICIP61757.2026.11630265
 links:
+  - icon: calendar
+    name: event
+    url: /events/icip-2026/
   - type: pdf
     url: ICIP_2026_Annotations_Pipeline_Pedro_Daniel_Rocha_accepted.pdf
   #- type: code
@@ -70,29 +73,20 @@ status: published
 <!-- Add the paper text or supplementary notes. Markdown, math, and code are supported. -->
 ---
 
+> **Copyright notice:** © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses. The published version is available via [IEEE Xplore](https://doi.org/10.1109/ICIP61757.2026.11630265).
+
+---
+
 ## Overview
 
-<figure>
-  <iframe 
-    src="graphical_abstract.pdf#toolbar=0&view=Fit&navpanes=0" 
-    width="100%" 
-    style="aspect-ratio: 1/0.99; border: none;">
-    <p>
-      This browser does not support PDFs. Please download the PDF to view it:
-      <a href="graphical_abstract.pdf">Download PDF</a>.
-    </p>
-  </iframe>
+![Overview of the proposed supervision-aware annotation pipeline.](figures/overview.png "Overview of the proposed supervision-aware annotation pipeline.")
+<!--<figure>
+  <img src="figures/overview.png" width="100%">
 
   <figcaption>
-  Overview of the proposed supervision-aware annotation pipeline. Starting from unlabeled data,
-  supervision through human annotations is obtained at different scales for defects and assets.
-  An initial model $f^1_\theta$, trained on asset-labeled data, generates model-predicted annotations.
-  Defect and asset labels are then merged using a supervision-aware function that prioritizes human labels,
-  producing a fully labeled dataset. Next, supervision-aware image cropping is applied to "zoom in" on
-  regions of interest. Finally, annotation spatial detail is refined via visual prompting with model
-  $f^2_\theta$, while preserving the supervised class identities.
+  Overview of the proposed supervision-aware annotation pipeline. 
   </figcaption>
-</figure>
+</figure>-->
 
 
 ### Background
@@ -116,12 +110,23 @@ status: published
 - Process Relevant ROIs by Cropping raw images based on Instance Locations
 - Refine Spatial Supervision through Visual Prompting of foundation model
 
-<figure>
+![Starting from unlabeled data, supervision through human annotations is obtained at different scales for defects and assets.](figures/method.png 'Starting from unlabeled data, supervision through human annotations is obtained at different scales for defects and assets. An initial model $f^1_\theta$, trained on asset-labeled data, generates model-predicted annotations. Defect and asset labels are then merged using a supervision-aware function that prioritizes human labels, producing a fully labeled dataset. Next, supervision-aware image cropping is applied to "zoom in" on regions of interest. Finally, annotation spatial detail is refined via visual prompting with model $f^2_\theta$, while preserving the supervised class identities.')
+<!--<figure>
+  <img src="figures/method.png" width="100%">
+  <figcaption>
+  Starting from unlabeled data, supervision through human annotations is obtained at different scales for defects and assets.
+  An initial model $f^1_\theta$, trained on asset-labeled data, generates model-predicted annotations. Defect and asset labels are then merged using a supervision-aware function that prioritizes human labels, producing a fully labeled dataset. Next, supervision-aware image cropping is applied to "zoom in" on regions of interest. Finally, annotation spatial detail is refined via visual prompting with model $f^2_\theta$, while preserving the supervised class identities.
+  </figcaption>
+</figure>-->
+
+
+![Canonical examples illustrating successive dataset variants.](figures/approach.png "Canonical examples illustrating successive dataset variants. Starting from defect-only supervision, asset annotations are scaled through model-assisted labeling, followed by supervision-aware cropping to focus on regions of interest, and finally refined into polygonal instances using model-assisted spatial localization.")
+<!--<figure>
   <img src="figures/approach.png" alt="Canonical examples illustrating successive dataset variants. " width="100%">
   <figcaption>
   Canonical examples illustrating successive dataset variants. Starting from defect-only supervision, asset annotations are scaled through model-assisted labeling, followed by supervision-aware cropping to focus on regions of interest, and finally refined into polygonal instances using model-assisted spatial localization.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Data
 
@@ -141,12 +146,13 @@ status: published
   - Distant-range Test Set: 9th bin
   - Cross-Fold Validation: k = 4
 
-<figure>
+![Normalized object scale distributions before and after supervision-aware cropping.](figures/data.png "Normalized object scale distributions before and after supervision-aware cropping. Cropping increases relative object size while preserving scale variability essential for multi-scale training.")
+<!--<figure>
   <img src="figures/data.png" alt="Normalized object scale distributions before and after supervision-aware cropping. " width="100%">
   <figcaption>
   Normalized object scale distributions before and after supervision-aware cropping. Cropping increases relative object size while preserving scale variability essential for multi-scale training.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Results
 
@@ -159,12 +165,13 @@ status: published
   - Full Test Set: Δμ +1.0% · Δσ −0.8%
     - 0.778 ± 0.138 → 0.788 ± 0.1
 
-<figure>
+![Detection performance.](figures/results.png "Detection performance ($AP_{50}$) for broken-class instances across 128 experiments: 2 test $\times$ 4 datasets $\times$ 4 folds $\times$ 4 seeds.")
+<!--<figure>
   <img src="figures/results.png" alt="Detection performance. " width="100%">
   <figcaption>
   Detection performance ($AP_{50}$) for broken-class instances across 128 experiments: 2 test $\times$ 4 datasets $\times$ 4 folds $\times$ 4 seeds.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Findings
 
@@ -189,6 +196,9 @@ status: published
 ---
 
 ## Conference Paper
+
+A self-archived accepted manuscript is provided below. <br>
+The published version is available in [IEEE Xplore](https://doi.org/10.1109/ICIP61757.2026.11630265).
 
 <iframe 
   src="ICIP_2026_Annotations_Pipeline_Pedro_Daniel_Rocha_accepted.pdf#toolbar=0&view=Fit&navpanes=0" 

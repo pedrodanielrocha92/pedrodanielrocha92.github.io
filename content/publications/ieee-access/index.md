@@ -74,33 +74,36 @@ status: published
 - PV, wind-blade, dam-wall, and power-line surveys each cover their asset well but stay in silos.
 - Recurring gaps addressed here: platform×sensor redundancy treated as separate categories, annotation quality underexplored, no transfer from general vision advances, weak operational-viability analysis.
 
-<figure>
+![Growth of publications per asset over the past decade.](figures/papers_over_years.png "Different illustrations of the count of published articles on electrical grid asset visual inspection over the past decade.")
+<!--<figure>
   <img src="figures/papers_over_years.png" alt="Growth of publications per asset over the past decade." width="100%">
   <figcaption>
   Different illustrations of the count of published articles on electrical grid asset visual inspection over the past decade.
   </figcaption>
-</figure>
+</figure>-->
 
 
 **Review Methodology**
 - Systematic search (Web of Science, ScienceDirect, IEEE Xplore, 2015–2024) with Boolean asset×vision×AI queries; PRISMA screening down to 67 studies, 45 datasets, 73 models, ranked by citations, venue, rigor, and task diversity.
 
-<figure>
+![PRISMA flowchart.](figures/PRISMA.png "PRISMA 2020 flow diagram of the literature selection process, showing the number of records identified, screened, assessed for eligibility, and included in the review.")
+<!--<figure>
   <img src="figures/PRISMA.png" alt="PRISMA flowchart." width="100%">
   <figcaption>
   PRISMA 2020 flow diagram of the literature selection process, showing the number of records identified, screened, assessed for eligibility, and included in the review.
   </figcaption>
-</figure>
+</figure>-->
 
 
 - Bibliometric mapping shows deep learning with object/defect detection as the mature axis, YOLO variants consolidating, renewables diversifying; weak links between diagnosis and operational decisions and across sensors motivate multimodal work.
 
-<figure>
+![Keyword co-occurrence map of the reviewed literature.](figures/vosviewer.png "Network visualization of co-occurring keywords in the computer vision and power line inspection literature. Node size represents keyword frequency, and link thickness indicates co-occurrence strength.")
+<!--<figure>
   <img src="figures/vosviewer.png" alt="Keyword co-occurrence map of the reviewed literature." width="100%">
   <figcaption>
   Network visualization of co-occurring keywords in the computer vision and power line inspection literature. Node size represents keyword frequency, and link thickness indicates co-occurrence strength.
   </figcaption>
-</figure>
+</figure>-->
 
 
 **Main Contributions**
@@ -109,33 +112,36 @@ status: published
 - Consolidation of 250+ references into diagrams plus in-depth synthesis of core works, datasets, and models per asset.
 - Bottleneck analysis (data, annotation, validation, metric–operation gap) and integrated embedded + multimodal + active-learning proposal.
 
-<figure>
+![System dimensions by input dimension and complexity.](figures/multiple_domain.png "Relationships and classification of considered system dimensions. The input dimension axis ranks each domain by the number of its primary dependencies, while their combination increases complexity.")
+<!--<figure>
   <img src="figures/multiple_domain.png" alt="System dimensions by input dimension and complexity." width="100%">
   <figcaption>
   Relationships and classification of considered system dimensions. The input dimension axis ranks each domain by the number of its primary dependencies, while their combination increases complexity.
   </figcaption>
-</figure>
+</figure>-->
 
 
 **Document Structure**
 
-<figure>
+![Document structure conceptualization.](figures/doc_struct.png "Overview of the document structure conceptualization, from visual inspections through acquisition and processing to applications, challenges, future directions, and conclusion.")
+<!--<figure>
   <img src="figures/doc_struct.png" alt="Document structure conceptualization." width="100%">
   <figcaption>
   Overview of the document structure conceptualization, from visual inspections through acquisition and processing to applications, challenges, future directions, and conclusion.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Visual Inspections
 
 Visual inspection is the most direct non-destructive testing method, now extended beyond the naked eye by digital cameras, drones, and computer vision that translate non-visible signals and automate decisions past fatigue and subjectivity. The model depends on algorithm and data; data on sensor and task annotations; task on asset defects and inspection means — isolating stages without careful interfaces creates emergent failures, and the field's model-centric bias has undervalued data.
 
-<figure>
+![System dimensions and domain samples.](figures/system_domain.png "Overview of the existing dimensions and corresponding domain samples relevant to inspection system modeling. Assets domain includes: Photovoltaics, Wind Turbines, Hydroelectric Dams, Power Lines, Voltage Insulators, and Substations. Means domain includes: UAVs, Helicopters, VTOL Aircrafts, Foot Patrols, Satellites, and Climbing Robots. Tasks domain includes detection of: Rust, Cracks, Vegetation, Bird Nests, Tilting of structures, and Sagging of power cables. Sensors domain includes: Visible Image, Infrared Thermography, Ultraviolet Imaging, LiDAR, X-Ray, and Hyperspectral. Data characteristics domain includes: Image Size, Number of images, Classes and instances, Level of label detail, and data Scope diversity. Algorithms domain includes: Digital Image Processing, Decision Trees, Multi-Layer Perceptrons, Convolutional Neural Networks, Vision Transformers, and Large Vision Models.")
+<!--<figure>
   <img src="figures/system_domain.png" alt="System dimensions and domain samples." width="100%">
   <figcaption>
   Overview of the existing dimensions and corresponding domain samples relevant to inspection system modeling. Assets domain includes: Photovoltaics, Wind Turbines, Hydroelectric Dams, Power Lines, Voltage Insulators, and Substations. Means domain includes: UAVs, Helicopters, VTOL Aircrafts, Foot Patrols, Satellites, and Climbing Robots. Tasks domain includes detection of: Rust, Cracks, Vegetation, Bird Nests, Tilting of structures, and Sagging of power cables. Sensors domain includes: Visible Image, Infrared Thermography, Ultraviolet Imaging, LiDAR, X-Ray, and Hyperspectral. Data characteristics domain includes: Image Size, Number of images, Classes and instances, Level of label detail, and data Scope diversity. Algorithms domain includes: Digital Image Processing, Decision Trees, Multi-Layer Perceptrons, Convolutional Neural Networks, Vision Transformers, and Large Vision Models.
   </figcaption>
-</figure>
+</figure>-->
 
 
 
@@ -154,12 +160,13 @@ Visual inspection is the most direct non-destructive testing method, now extende
 - Bottlenecks are on-site collection and analytic processing; manual work is slow, skilled, and inconsistent, and more volume without recall gains only deepens the interpretation backlog.
 - Automate progressively like driving levels: formalize protocols first, then encode operator instincts (glare avoidance, wind/EMI response, obstacle handling); PV with cataloged failure modes is most viable, highly variable assets favor hybrid human oversight.
 
-<figure>
+![Current electrical grid inspection workflow.](figures/current_workflow.png "Overview of the current electrical grid inspection workflow. The assets to be inspected are determined by the management strategy, which leads to inspection plans detailing the required resources. Data collection follows, using appropriate technologies for each task. The data is then processed to identify defects, producing a report on asset quality and condition to guide potential replacements and repairs.")
+<!--<figure>
   <img src="figures/current_workflow.png" alt="Current electrical grid inspection workflow." width="100%">
   <figcaption>
   Overview of the current electrical grid inspection workflow. The assets to be inspected are determined by the management strategy, which leads to inspection plans detailing the required resources. Data collection follows, using appropriate technologies for each task. The data is then processed to identify defects, producing a report on asset quality and condition to guide potential replacements and repairs.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Data Acquisition
 
@@ -175,35 +182,38 @@ Data is spatial visual information (pixels/voxels: visible, thermal, depth, poin
 - Multi/hyperspectral (few vs. hundreds of bands): vegetation indices and encroachment at scale, insulation aging, transformer oil leaks including UV-induced fluorescence.
 - X-ray radiography: internal cracks, voids, gas, insulation faults in transformers/breakers/cables without disassembly; costly, safety-constrained, now increasingly portable.
 
-<figure>
+![Sensing technologies overview.](tables/sensors.png "Overview of Visual Sensing Technologies for Electrical Grid Asset Inspection Tasks.")
+<!--<figure>
   <img src="tables/sensors.png" alt="Sensing technologies overview." width="100%">
   <figcaption>
     Overview of Visual Sensing Technologies for Electrical Grid Asset Inspection Tasks.
   </figcaption>
-</figure>
+</figure>-->
 
 **Means and Platforms**
 - Stationary structures give continuous high-resolution monitoring with standard sensors but narrow coverage; satellites give global on-demand coverage at 0.25–0.5 m/pixel but with cost, latency, weather, and resolution limits — continuous fixed sensing pays mainly for critical substations/transformers.
 - Foot patrols adapt to dense/vegetated/indoor sites with bottom-up detail but are slow and risky; road vehicles speed distributed surveys passively along drivable paths but miss elevated assets.
 - Helicopters cover remote lines fast with heavy multi-sensor payloads but at high cost and staffing needs; climbing robots inspect live conductors closely but slowly on-wire; multirotors hover precisely with quick deploy but short endurance; fixed-wing spans long corridors fast but needs launch/landing and suffers motion effects; hybrid VTOL mixes both at higher complexity and cost.
 
-<figure>
+![Means and platforms overview.](tables/means.png "Overview of Means and Platforms used for Electrical Grid Asset Inspection Tasks.")
+<!--<figure>
   <img src="tables/means.png" alt="Means and platforms overview." width="100%">
   <figcaption>
     Overview of Means and Platforms used for Electrical Grid Asset Inspection Tasks.
   </figcaption>
-</figure>
+</figure>-->
 
 **Scale and Distance**
 - Match distance to defect size: helicopters and fixed-wing stand off for meter-scale tilt, sag, and clearance; multirotor and VTOL close in for centimeter-scale insulator and fitting damage; climbing robots and VTOL resolve millimeter-scale cracks, pins, and wire strands.
 - Design acquisition for downstream analysis, not the reverse: close-ups miss misalignment, high-speed passes miss tiny hardware.
 
-<figure>
+![Inspection distances and defect scales.](tables/scale_distance.png "Overview of operational inspection distances for different platforms, adapted from [82]. Helicopters and fixed-wing UAVs require greater safety distances due to low maneuverability. VTOLs can operate closer to power lines and structures, while multi-rotor UAVs excel in localized inspections. Climbing robots are restricted to cable navigation.")
+<!--<figure>
   <img src="tables/scale_distance.png" alt="Inspection distances and defect scales." width="100%">
   <figcaption>
     Overview of operational inspection distances for different platforms, adapted from [82]. Helicopters and fixed-wing UAVs require greater safety distances due to low maneuverability. VTOLs can operate closer to power lines and structures, while multi-rotor UAVs excel in localized inspections. Climbing robots are restricted to cable navigation.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Data Processing
 
@@ -214,12 +224,13 @@ Scope here is deep-learning vision, from its evolution through development stage
 - Sequence modeling moved from bag-of-words through RNN/LSTM to self-attention transformers and BERT; vision followed with patched transformers, distilled data-efficient variants, and shifted-window hierarchies for high resolution.
 - Foundation and vision-language models (contrastive pretraining, text-to-image, few-shot, pathwise, promptable segmentation, and recent large multimodal releases) generalize well broadly but underperform on grid imagery with repetitive, subtle, low-contrast defects.
 
-<figure>
+![Deep vision evolution.](figures/dl_evo.png "Overview of deep learning evolution applied to computer vision, from explicit rules through feature classification and extraction to self-attention and multimodal learning.")
+<!--<figure>
   <img src="figures/dl_evo.png" alt="Deep vision evolution." width="100%">
   <figcaption>
   Overview of deep learning evolution applied to computer vision, from explicit rules through feature classification and extraction to self-attention and multimodal learning.
   </figcaption>
-</figure>
+</figure>-->
 
 **Algorithms and Architectures**
 - Build stages: handling (sourcing, diversity, splits, balancing; curation, granularity, hierarchy; denoising) → preprocessing (normalization, augmentation, synthesis) → design (blocks, layers, size, residual/dense links, attention/gating) → learning (paradigm, loss, scheduling, regularization) → deployment (pruning, quantization, distillation, latency, edge/cloud) → evaluation (thresholded metrics, error analysis, robustness, ablations).
@@ -231,12 +242,13 @@ Scope here is deep-learning vision, from its evolution through development stage
 - Data-centric AI engineers quality, diversity, and labeling over hyperparameters: curated small sets beat big noisy ones, label-error auditing pays, and active learning queries only the most informative samples or relabels.
 - Agentic patterns (reflection, tool use, planning, multi-agent collaboration) point toward systems that reassess uncertainty and reacquire data from better viewpoints or modalities.
 
-<figure>
+![Model-centric and data-centric approaches.](figures/data_centric.png "Overview of model-centric and data-centric approaches. Model-centric feedback loops involve hyperparameter optimization, which may eventually expand to include architectural definition. The data-centric approach introduces an additional feedback loop that extends to earlier stages of model development, aiming to influence not only data annotations but eventually data acquisition as well.")
+<!-- <figure>
   <img src="figures/data_centric.png" alt="Model-centric and data-centric approaches." width="100%">
-  <figcaption> 
+  <figcaption>
    Overview of model-centric and data-centric approaches. Model-centric feedback loops involve hyperparameter optimization, which may eventually expand to include architectural definition. The data-centric approach introduces an additional feedback loop that extends to earlier stages of model development, aiming to influence not only data annotations but eventually data acquisition as well.
   </figcaption>
-</figure>
+</figure> -->
 
 ### Application Scenarios
 
@@ -245,65 +257,74 @@ Coverage is descriptive per asset with comparative tables in the paper, emphasiz
 **Power Generation**
 
 - PV modules (thermal, drone): hotspot detection from thresholding to lightweight detectors; thermal-pattern classification into standard anomaly classes with ensembles, edge quantization, and tracking-based mapping/georeferencing; domain shift handled via contrastive embeddings and nearest-neighbor detection.
-<figure>
+![PV modules literature and results.](tables/pv_modules.png)
+<!--<figure>
   <img src="tables/pv_modules.png" alt="PV modules literature and results." width="100%">
-</figure>
+</figure>-->
 <br>
 
 
 - PV cells (luminescence, fixed): open electroluminescence sets with confidence-weighted labels; automatic segmentation for classification; large industrial anomaly sets with refined boxes; merged-class and synthetic balancing plus semi-supervised student-teacher training.
-<figure>
+![PV cells literature and results.](tables/pv_cels.png)
+<!--<figure>
   <img src="tables/pv_cels.png" alt="PV cells literature and results." width="100%">
-</figure>
+</figure>-->
 
 <br>
 
 
 - Wind blades (visible/thermal, drone): public high-resolution damage sets where patching and finer-grained boxes matter most; stitched full-blade reconstruction for sub-millimeter coverage; background masking for savings; visible-plus-thermal fusion to reject false damage.
-<figure>
+![Wind blades literature and results.](tables/wind.png)
+<!--<figure>
   <img src="tables/wind.png" alt="Wind blades literature and results." width="100%">
-</figure>
+</figure>-->
 <br>
 
 - Dam walls (visible, climbing/ROV): patch classification with pseudo-localization; lightweight underwater segmentation with physical crack sizing; multi-defect segmentation plus 3D reconstruction and counting; synthetic underwater translation with leakage and direct-from-latent caveats.
-<figure>
+![Dam walls literature and results.](tables/dams.png)
+<!--<figure>
   <img src="tables/dams.png" alt="Dam walls literature and results." width="100%">
-</figure>
+</figure>-->
 <br>
 
 
 **Transmission and Distribution**
 - Conductors and structures (LiDAR, drone): rural-scale point datasets with explainable tiny models vs. heavy transformers; symmetry-aware segmentation; real-time reflectivity/geometry classification; autonomous extraction/modeling and hazard-distance reporting; vendor tools for classification and sag/tilt measurements.
-<figure>
+![Power lines LiDAR literature and results.](tables/pl_lidar.png)
+<!--<figure>
   <img src="tables/pl_lidar.png" alt="Power lines LiDAR literature and results." width="100%">
-</figure>
+</figure>-->
 <br>
 
 - Vegetation and foreign objects (satellite, drone, tower stereo): satellite-plus-LiDAR hybrid indices; orthomosaic ensembles; calibrated stereo ranging; synthetic foreign-object sets with strong detectors but false-alarm and overfit risks; integrated navigation-plus-detection pipelines.
 
-<figure>
+![Power lines visible-light literature and results.](tables/pl_rgb.png)
+<!--<figure>
   <img src="tables/pl_rgb.png" alt="Power lines visible-light literature and results." width="100%">
   <figcaption>
-</figure>
+</figure>-->
 <br>
 
 - Insulators and components (visible, drone): close-up defect sets with careful validation splits; disc-level relabeling; cascade string-then-defect designs needing end-to-end scores; synthetic and game-engine sets useful but diversity-limited; unsupervised reconstruction baselines; broken-insulator redesigns; merged multi-source sets with same-asset leakage; multi-asset sets for detection, classification, and imbalance-aware anomaly detection; rust, corrosion, occlusion/scale studies, ultrasmall-bolt and wire-damage detectors.
 
-<figure>
+![Insulators literature and results.](tables/insulators.png)
+<!--<figure>
   <img src="tables/insulators.png" alt="Insulators literature and results." width="100%">
-</figure>
+</figure>-->
 
 
-<figure>
+![Components literature and results.](tables/components.png)
+<!--<figure>
   <img src="tables/components.png" alt="Components literature and results." width="100%">
-</figure>
+</figure>-->
 <br>
 
 - Substations and transformers (thermal/ultraviolet, fixed): smart thermal cameras with severity thresholds and asset detectors; improved detectors with robustness checks; instance segmentation plus temperature rules; box-to-mask weakly supervised segmentation toward multimodal condition assessment; corona mode studies from visible patterns to daylight ultraviolet systems; large weakly supervised substation segmentation sets.
 
-<figure>
+![Substations literature and results.](tables/substations.png)
+<!--<figure>
   <img src="tables/substations.png" alt="Substations literature and results." width="100%">
-</figure>
+</figure>-->
 <br>
 
 
@@ -346,12 +367,13 @@ Deep vision can transform reliability, safety, and cost, but only with scale-rea
 - Loop: unlabeled data → deployed-model inference → confidence-ranked output → human validation → labeled pool → latent-similarity selection for diversity → training set → retraining → improved deployment, repeated continuously.
 - Reporting closes the loop: dynamic and periodic updates of findings, measurements, and geospatial layers into an asynchronous digital twin with database growth.
 
-<figure>
+![Proposed automated ecosystem.](figures/data_centric_workflow.png "Proposed automated ecosystem integrating embedded vision and data-centric multimodal active learning methodologies. The embedded vision system validates both the quantity and quality of the acquired data. Spatial and time-series data are combined into a multimodal input to leverage domain knowledge transfer. The model's iterative development incorporates a human validator and training data selection within an active learning paradigm. Efficient reporting of asset conditions is achieved through a digital twin interface.")
+<!--<figure>
   <img src="figures/data_centric_workflow.png" alt="Proposed automated ecosystem." width="100%">
   <figcaption>
   Proposed automated ecosystem integrating embedded vision and data-centric multimodal active learning methodologies. The embedded vision system validates both the quantity and quality of the acquired data. Spatial and time-series data are combined into a multimodal input to leverage domain knowledge transfer. The model's iterative development incorporates a human validator and training data selection within an active learning paradigm. Efficient reporting of asset conditions is achieved through a digital twin interface.
   </figcaption>
-</figure>
+</figure>-->
 
 ### Conclusion
 
