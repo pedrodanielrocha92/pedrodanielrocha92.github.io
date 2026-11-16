@@ -26,7 +26,7 @@ main:
     weight: 50
   - name: Events
     identifier: 884b15b3
-    url: /#events
+    url: /events/
     weight: 60
   - name: Projects
     identifier: 9c148d17
