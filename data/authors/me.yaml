@@ -23,20 +23,28 @@ affiliations:
   - name: "University of Coimbra"
     url: "https://www.uc.pt/"
 links:
+
   - icon: "at-symbol"
-    url: "mailto:pedro.rocha@co.it.pt"
+    url: "mailto:pedrodanielrocha92@gmail.com"
     label: "E-mail Me"
   - icon: "brands/linkedin"
     url: "https://www.linkedin.com/in/pedrodanielrocha/"
-  - icon: "brands/github"
-    url: "https://github.com/pedrodanielrocha92"
-  - icon: "academicons/researchgate"
-    url: "https://www.researchgate.net/profile/Pedro-Rocha-95"
-    label: "ResearchGate"
-  - icon: "academicons/google-scholar"
-    url: "https://scholar.google.com/citations?user=o2Ggia8AAAAJ"
+
   - icon: "academicons/orcid"
     url: "https://orcid.org/0009-0004-8184-7779"
+  - icon: "academicons/google-scholar"
+    url: "https://scholar.google.com/citations?user=o2Ggia8AAAAJ"
+  - icon: "academicons/researchgate"
+    url: "https://www.researchgate.net/profile/Pedro-Daniel-Rocha"
+    label: "ResearchGate"
+
+  - icon: "brands/github"
+    url: "https://github.com/pedrodanielrocha92"
+  - icon: "brands/kaggle"
+    url: "https://www.kaggle.com/pedrodanielrocha"
+  - icon: "brands/huggingface"
+    url: "https://huggingface.co/PedroDanielRocha"
+
 interests:
   - "Computer Vision"
   - "Automated Inspection"
