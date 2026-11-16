@@ -1,31 +1,37 @@
 ---
-title: "EDP Labelec Featured by CNN Portugal"
-date: '2025-09-13T00:00:00Z'
+title: "EDP Labelec Featured by CNN Portugal: A Reflection on Applied Research"
+date: 2025-09-13
 
 event_name: CNN Inovação - EDP Labelec
 event_url: https://cnnportugal.iol.pt/videos/cnn-inovacao-edp-labelec/68c834c90cf29d28d828af1b
 
-summary: "A reflection on applied research and innovation at EDP Labelec following its feature on CNN Portugal."
+location: Lisbon, Portugal
+
+summary: "The drone-based inspection research I contribute to at EDP Labelec was featured by CNN Portugal."
 abstract: |
   EDP Labelec’s research and innovation work was featured by CNN Portugal, highlighting the connection between scientific advances, engineering challenges, and practical solutions for electrical infrastructure.
 
-event_start: '2025-09-13T00:00:00Z'
-event_end: '2025-09-13T23:59:59Z'
+event_start: 2025-09-13
+event_end: 2025-09-13
 event_all_day: true
 
 authors:
   - me
 
 tags:
+  - EDP Labelec
   - Applied Research
   - Computer Vision
   - Artificial Intelligence
   - Electrical Infrastructure
-  - Innovation
-  - EDP
-  - Labelec
 
-featured: false
+featured: ture
+
+image:
+    caption: "Working at Labelec ofices in Lisbon, Portugal."
+    focal_point: Center
+    preview_only: false
+
 
 links:
   - icon: link
@@ -45,13 +51,9 @@ projects: []
 
 ---
 
-It was great to see EDP Labelec’s research and innovation work featured by CNN Portugal.
-
+It was great to see the research and innovation work I help develop at EDP Labelec featured by CNN Portugal.
 
 {{< youtube Js7b6zR1Dq8 >}}
-
-
-### From Research to Impact
 
 Working in a non-academic research environment provides a different perspective on applied research. Improving and developing new methods is only part of the picture: meaningful innovation requires connecting scientific advances with practical engineering challenges.
 

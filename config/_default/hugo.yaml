@@ -21,6 +21,9 @@ removePathAccents: true
 ## PAGE OPTIONS
 ############################
 
+# Timezone used to render dates and times (event times display in local time).
+timeZone: Europe/Lisbon
+
 cascade:
   - target:
       path: /slides/**

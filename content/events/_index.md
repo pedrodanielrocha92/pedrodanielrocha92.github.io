@@ -1,13 +1,9 @@
 ---
 title: Events & Activities
-cms_exclude: true
+cms_exclude: false
 #url: talk
 
 # View
-view: card
-
-# Optional cover image (relative to `assets/media/` folder).
-image:
-  caption: ''
-  filename: ''
+view: "slides-gallery" # card compact showcase citation list masonry article-grid date-title-summary slides-gallery
 ---
+
