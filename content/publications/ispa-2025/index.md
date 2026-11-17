@@ -43,7 +43,7 @@ hugoblox:
     # arxiv: ""
     doi: 10.1109/ISPA66905.2025.11259463
 links:
-  - icon: document
+  - icon: calendar
     name: event
     url: /events/ispa-2025/
 
